@@ -1,0 +1,112 @@
+body {
+    background: #cafaf7;
+background: linear-gradient(90deg,rgba(202, 250, 247, 1) 0%, rgba(148, 225, 232, 1) 45%, rgba(191, 222, 242, 1) 92%);
+
+}
+.pictures {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0px;
+    flex: 1;
+    
+}
+
+.pictures2 {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0px;
+    flex: 1;
+}
+
+.navbar {
+    background-color: #333;
+    padding: 10px 0;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+}
+
+.navbar a:hover {
+    background-color: #555;
+    color: #04AA6D;
+}
+
+.row1 {
+    display: flex;
+}
+
+.overview {
+    max-width: 600px
+}
+
+.row2 {
+    display: flex;
+}
+
+.experience {
+    max-width: 600px;
+}
+
+.resources {
+    width: 400px;
+}
+
+.eventstable {
+    max-width: 700px;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.9em;
+    font-family: sans-serif;
+    min-width: 400px;
+    box-shadow: 0 0 20px rgba(0,0,0,0, 0.15);
+}
+
+.eventstable thead tr{
+    background-color: #009879;
+    color: #ffffff;
+    text-align: center;
+}
+
+.eventstable th, 
+.eventstable td {
+    padding: 12px 15px;
+}
+
+.eventstable tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+.eventstable tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+.eventstable tbody tr:last-of-type {
+    border-bottom: 2px solid #009879;
+}
+
+.eventstable tbody tr:hover {
+    background-color: cornflowerblue;
+}
+
+.tablecontainer {
+    display: flex;
+    justify-content: center;
+} 
+
+img.tournament {
+    object-fit: cover;
+}
+
+
